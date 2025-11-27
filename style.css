@@ -1,0 +1,20 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#0b1220;color:#eaeef9}
+a{color:inherit;text-decoration:none}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+.nav{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#0f172a;padding:16px 24px;position:sticky;top:0;border-bottom:1px solid #1f2937}
+.brand{font-weight:700}
+.btn{padding:10px 14px;border:1px solid #334155;background:#111827;color:#e5e7eb;border-radius:10px;cursor:pointer}
+.btn:hover{background:#1f2937}
+.card{background:#0f172a;border:1px solid #1f2937;border-radius:14px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.input,.select,.textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #334155;background:#0b1220;color:#eaeef9}
+.label{font-size:12px;color:#9ca3af;margin-bottom:6px;display:block}
+.row{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.badge{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;border:1px solid #334155;font-size:12px}
+.badge.fresh{border-color:#16a34a}
+.badge.near{border-color:#f59e0b}
+.badge.expired{border-color:#ef4444}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:10px;border-bottom:1px solid #1f2937}
+.footer{text-align:center;color:#9ca3af;padding:24px}
